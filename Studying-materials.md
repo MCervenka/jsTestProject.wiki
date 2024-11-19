@@ -6,4 +6,4 @@ https://www.itnetwork.cz/javascript/zaklady/javascript-tutorial-uvod-do-javascri
 
 https://learn.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-windows - node JS on windows - needed for running commands in VS code
 
-https://exercism.org/?fbclid=IwAR1R8Su8V3fSi-eBueWUx2StjB7oqrw_Ra0mhqJPSOHaO5ob-7wiJ2T_v0o
+https://exercism.org/?fbclid=IwAR1R8Su8V3fSi-eBueWUx2StjB7oqrw_Ra0mhqJPSOHaO5ob-7wiJ2T_v0o - Exercism
